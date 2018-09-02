@@ -14,6 +14,7 @@ import androidx.preference.SwitchPreferenceCompat;
 import android.provider.Settings;
 import androidx.preference.PreferenceManager;
 
+import org.lineageos.settings.utils.FileUtils;
 import org.lineageos.settings.R;
 
 public class OnePulseModeFragment extends PreferenceFragmentCompat implements
