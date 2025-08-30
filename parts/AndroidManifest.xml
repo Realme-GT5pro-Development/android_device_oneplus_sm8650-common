@@ -58,5 +58,17 @@
             android:resource="@string/one_pulse_mode_enable_summary" />
     </activity>
 
+    <service
+        android:name=".display.OnePulseModeTileService"
+        android:exported="true"
+        android:icon="@drawable/ic_opm_tile"
+        android:label="@string/one_pulse_mode_enable_title"
+        android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+        <intent-filter>
+            <action
+                android:name="android.service.quicksettings.action.QS_TILE"/>
+        </intent-filter>
+    </service>
+
     </application>
 </manifest>
