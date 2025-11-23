@@ -9,7 +9,7 @@ import android.content.Context;
 import android.content.SharedPreferences;
 import android.os.Bundle;
 import androidx.preference.Preference;
-import androidx.preference.PreferenceFragmentCompat;
+import com.android.settingslib.widget.SettingsBasePreferenceFragment;
 import androidx.preference.SwitchPreferenceCompat;
 import android.provider.Settings;
 import androidx.preference.PreferenceManager;
@@ -17,7 +17,7 @@ import androidx.preference.PreferenceManager;
 import org.lineageos.settings.utils.FileUtils;
 import org.lineageos.settings.R;
 
-public class OnePulseModeFragment extends PreferenceFragmentCompat implements
+public class OnePulseModeFragment extends SettingsBasePreferenceFragment implements
         SharedPreferences.OnSharedPreferenceChangeListener {
 
     private SwitchPreferenceCompat mOnePulseModePreference;
